@@ -1,0 +1,9 @@
+{
+  "name": "FloraAI - Smart Plant Care",
+  "description": "An all-in-one AI-powered plant health monitoring and care management platform for identification, diagnosis, and proactive maintenance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
